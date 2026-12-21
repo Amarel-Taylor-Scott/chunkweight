@@ -1,0 +1,22 @@
+# chunkweight (MIT NumPy-Only Honest Evaluation & 0-100 Analog Calibration Toolkit)
+
+> Sample weighting by chunk behavior: partition rows into contiguous, interleaved, or feature-cluster chunks, downweight chunks that hurt out-of-fold transfer, validate on held-out splits against a permutation null, and calibrate 0-100 analog confidence (70.0 default usable floor). numpy-only.
+
+## Key Artifacts
+- [README.md](README.md): Methodology, Python API, CLI usage, and `0-100` analog confidence calibration (`70.0` default usable floor).
+- [SKILL.md](SKILL.md): Agent skill instructions and deterministic CLI workflow.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Statistical literature citations and clean-room MIT originality notice.
+- [LICENSE](LICENSE): MIT License.
+
+## Quickstart
+- Install: `python3 -m pip install --no-deps --no-build-isolation .`
+- Built-in demo: `chunkweight demo`
+- Run CSV workflow: `chunkweight fit data.csv --target y`
+- Run offline tests: `pytest -q`
+
+## Free Analog Org Brain & Computer-Use Ecosystem
+- [Open-Core Analog Org Brain Generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Self-hosted `0-100` analog epistemic memory engine and MCP server.
+- [Free Computer-Use Org Brain Overview](https://teleionlabs.com/computer-use): Continuous `0-100` confidence calibration, Set-of-Mark relay, and tamper-evident execution tapes.
+- [Free Zero-Login 0-100 Analog Contradiction Grader](https://teleionlabs.com/grader): Zero-login browser contradiction and epistemic contention grader.
+- [Pre-Click Confidence Co-Pilot Playground](https://amarel-taylor-scott.github.io/playgrounds/pre-click-confidence-copilot/): Interactive Set-of-Mark `70%` pre-click confidence and DOM quarantine studio.
+- [Free One-Click Remote MCP Org Brain](https://app.teleionlabs.com/start): Instant free remote MCP Org Brain setup.

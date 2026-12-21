@@ -4,14 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chunkweight"
-version = "0.1.0"
-description = "Weight samples by CHUNK behavior: partition rows into chunks, downweight the chunks that hurt out-of-fold transfer, and judge the result on a held-out split against a magnitude-matched null — because chunk reweighting overfits the split it is tuned on. numpy-only."
+version = "0.2.0"
+description = "Sample weighting by chunk behavior: partition rows into contiguous, interleaved, or feature-cluster chunks, downweight chunks that hurt out-of-fold transfer, validate on held-out splits against a permutation null, and calibrate 0-100 analog confidence (70.0 default usable floor). numpy-only."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "Amarel Taylor Scott" }]
-keywords = ["machine-learning", "sample-weighting", "chunks", "robust", "cross-validation", "tabular", "kaggle"]
+keywords = ["machine-learning", "sample-weighting", "chunks", "robust", "cross-validation", "tabular", "analog-confidence"]
 dependencies = ["numpy>=1.20"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/chunkweight"
+Issues = "https://github.com/Amarel-Taylor-Scott/chunkweight/issues"
+Documentation = "https://teleionlabs.com/computer-use"
 
 [project.scripts]
 chunkweight = "chunkweight.cli:main"
@@ -21,3 +26,6 @@ dev = ["pytest"]
 
 [tool.setuptools]
 packages = ["chunkweight"]
+
+[tool.setuptools.package-data]
+chunkweight = ["data/*.json"]

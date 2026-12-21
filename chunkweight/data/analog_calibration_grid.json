@@ -1,0 +1,27 @@
+{
+  "scale_max": 100.0,
+  "default_usable_confidence_0_100": 70.0,
+  "round_digits": 2,
+  "bounds": {
+    "usable_confidence_floor_0_100": [
+      50.0,
+      95.0
+    ]
+  },
+  "allowed_numeric_literals": [
+    0,
+    1,
+    -1,
+    0.0,
+    1.0
+  ],
+  "weights": {
+    "transfer_skill": 0.55,
+    "null_certainty": 0.3,
+    "lift_or_efficiency": 0.15
+  },
+  "lift_saturation": 0.25,
+  "gap_penalty_multiplier": 50.0,
+  "failed_null_cap_0_100": 64.0,
+  "schema_id": "universal.chunkweight.analog_calibration_grid.v1"
+}

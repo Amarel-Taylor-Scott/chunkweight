@@ -14,9 +14,9 @@
 - Run CSV workflow: `chunkweight fit data.csv --target y`
 - Run offline tests: `pytest -q`
 
-## Free Analog Org Brain & Computer-Use Ecosystem
+## Analog Org Brain & Computer-Use Ecosystem
 - [Open-Core Analog Org Brain Generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Self-hosted `0-100` analog epistemic memory engine and MCP server.
-- [Free Computer-Use Org Brain Overview](https://teleionlabs.com/computer-use): Continuous `0-100` confidence calibration, Set-of-Mark relay, and tamper-evident execution tapes.
-- [Free Zero-Login 0-100 Analog Contradiction Grader](https://teleionlabs.com/grader): Zero-login browser contradiction and epistemic contention grader.
+- [Computer-Use Org Brain Overview](https://teleionlabs.com/computer-use): Continuous `0-100` confidence calibration, Set-of-Mark relay, and tamper-evident execution tapes.
+- [Zero-Login 0-100 Analog Contradiction Grader](https://teleionlabs.com/grader): Zero-login browser contradiction and epistemic contention grader.
 - [Pre-Click Confidence Co-Pilot Playground](https://amarel-taylor-scott.github.io/playgrounds/pre-click-confidence-copilot/): Interactive Set-of-Mark `70%` pre-click confidence and DOM quarantine studio.
-- [Free One-Click Remote MCP Org Brain](https://app.teleionlabs.com/start): Instant free remote MCP Org Brain setup.
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

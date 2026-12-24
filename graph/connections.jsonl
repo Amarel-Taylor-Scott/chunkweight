@@ -1,0 +1,21 @@
+{"from": "github:Amarel-Taylor-Scott/chunkweight", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#cli", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#continuous-0-100-analog-confidence-calibration-v020", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#layout", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#reference-artifacts--analog-org-brain-ecosystem", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#the-trap-shown-honestly-chunkweight-demo", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#the-verdict-held_out", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#what-it-does", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/README.md#why-chunks-and-why-be-paranoid-about-them", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/SKILL.md", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/__init__.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/analog_calibration.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/chunks.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/cli.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/core.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/data/analog_calibration_grid.json", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/influence.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/synth.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/chunkweight/validate.py", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/chunkweight/tests", "to": "github:Amarel-Taylor-Scott/chunkweight", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
